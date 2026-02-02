@@ -4,7 +4,7 @@ export function Hero(): ReactNode {
   return (
     <section
       id="hero"
-      className="relative flex min-h-[calc(100vh-4rem)] w-full items-center justify-center bg-slate-950 px-6 py-12 sm:px-10 md:px-16 md:py-10"
+      className="relative flex min-h-[calc(100vh-4rem)] w-full items-center justify-center bg-slate-950 px-6 py-12 sm:px-10 md:px-16 md:py-10 "
     >
       <div className="pointer-events-none absolute -right-40 -top-40 h-80 w-80 rounded-full bg-accent-500/20 blur-3xl" />
       <div className="pointer-events-none absolute -left-40 bottom-[-8rem] h-80 w-80 rounded-full bg-emerald-500/15 blur-3xl" />
